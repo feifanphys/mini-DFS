@@ -1,0 +1,7 @@
+.vscode/
+build/
+proto/
+sample_files/
+data/
+./metadata.db
+.DS_Store
